@@ -1,0 +1,181 @@
+.thumbnail {
+  width: 100%;
+}
+
+.video-title {
+  margin-top: 0;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  margin-bottom: 10px;
+}
+
+.video-info-grid {
+  display: grid;
+  grid-template-columns: 50px 1fr;
+}
+
+.profile-picture {
+  width: 36px;
+  border-radius: 50px;
+}
+
+.thumbnail-row {
+  margin-bottom: 8px;
+  position: relative;
+}
+
+.video-author,
+.video-stats {
+  font-size: 12px;
+  color: rgb(96, 96, 96);
+}
+
+.video-author {
+  margin-bottom: 4px;
+}
+
+.display-main {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  column-gap: 16px;
+  row-gap: 40px;
+}
+
+@media (max-width: 750px) {
+  .video-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (min-width: 751px) and (max-width: 999px) {
+  .video-grid {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+
+@media (min-width: 1000px) {
+  .video-grid {
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+  }
+}
+
+.video-time {
+  font-size: 12px;
+  font-weight: 500;
+  padding: 4px;
+  border-radius: 2px;
+  background-color: black;
+  color: white;
+  position: absolute;
+  bottom: 8px;
+  right: 5px;
+}
+
+a{
+  font-family: Roboto, sans-serif;
+  font-weight: normal;
+   margin-bottom: 0px;
+   color: black;
+}
+
+ .container {
+    justify-content: center;
+    display: flex;
+   
+  margin: 0;
+    position: relative; /* Acts as the reference point (0, 0) */
+    z-index: 100;
+  }
+
+ .box{
+    width: 493px;
+    max-height: 195px;
+    font-family: Roboto, Arial;
+    border: 2px solid #ccc;
+    border-radius: 2%;
+    position: absolute;
+    /* Exact coordinates inside the container */
+    top: -45px;   /* 80px down from the top */
+    
+    margin: 20px;
+    background-color: #ffffff;
+    box-sizing: border-box;
+    position: relative;
+    display: inline-block;
+  }
+  /*REMOVE */
+.header {
+  height: 55px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 300; /* Keeps top bar & dropdown above sidebar (200) */
+  background-color: white;
+  border-bottom: 1px solid rgb(228, 228, 228);
+  overflow: visible;
+}
+
+.middle-section {
+  flex: 1;
+  margin-left: 70px;
+  margin-right: 35px;
+  max-width: 500px;
+  display: flex;
+  align-items: center;
+  position: relative; /* Anchors #itemList to this search area */
+  overflow: visible;
+}
+
+/* Clean YouTube-style dropdown */
+#itemList {
+  position: absolute;
+  top: 47px;                /* Directly under the search input */
+  left: 0;
+  width: calc(100% - 76px); /* Matches .search-bar width (subtracts 66px button + 10px margin) */
+  height: auto;
+
+  list-style: none;         /* Removes bullet points */
+  margin: 0;
+  padding: 6px 0;           /* Clean top/bottom breathing room */
+  background-color: #ffffff;
+  border: 1px solid rgb(204, 204, 204);
+  border-radius: 4px;      /* Modern rounded YouTube dropdown corners */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  box-sizing: border-box;
+  display: none;
+  z-index: 1000;
+}
+
+#itemList li {
+  margin: 0;
+  padding: 0;
+}
+
+/* Makes the entire row clickable and look like a YouTube suggestion */
+.SearchItems {
+  display: block;
+  padding: 8px 16px;
+  font-family: Roboto, Arial, sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  color: #0f0f0f;
+  text-decoration: none;
+}
+
+.SearchItems:hover {
+  background-color: #f2f2f2; /* Subtle YouTube gray hover highlight */
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+
+
+
