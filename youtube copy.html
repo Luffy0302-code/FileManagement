@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>YouTube.com Clone</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/general.css">
+    <link rel="stylesheet" href="styles/header.css">
+    <link rel="stylesheet" href="styles/main-panels.css">
+    <link rel="stylesheet" href="styles/sidebar.css">
+
+    <style>
+   
+
+
+    </style>
+  </head>
+
+  <body>
+    <header class="header">
+      <div class="left-section">
+        <img class="hamburger-menu" src="icons/hamburger-menu.svg">
+        <img class="youtube-logo" src="Resources/Res1.ico">
+        <img class="youtube-logo" src="Resources/Res100.ico">
+      </div>
+    
+ <div class="middle-section">
+  <input class="search-bar" type="text" placeholder="Search" id="searchInput">
+  <button class="search-button">
+    <img class="search-icon" src="icons/search.svg">
+    <div class="tooltip">Search</div>
+  </button>
+
+  <ul id="itemList">
+    <li><a href="#Download-Section" class="SearchItems">Download Section</a></li>
+    <li><a href="#Help-Section" class="SearchItems">Information/Help Section</a></li>
+    <li><a href="#Top" class="SearchItems">Home Page</a></li>
+    
+  </ul>
+</div>
+
+
+      <div class="right-section">
+       
+        
+        
+      </div>
+       
+
+    </header>
+  
+    <nav class="sidebar">
+      <a href="youtube.html" id="Link-Home">
+        <div class="sidebar-link">
+          <img src="icons/home.svg">
+          <div>Home</div>
+        </div>
+      </a>
+      <div class="sidebar-link">
+        <img src="icons/explore.svg">
+        <div>Explore</div>
+      </div>
+      <div class="sidebar-link">
+        <img src="icons/subscriptions.svg">
+        <div>Subscriptions</div>
+      </div>
+      <div class="sidebar-link">
+        <img src="icons/originals.svg">
+        <div>Originals</div>
+      </div>
+      <div class="sidebar-link">
+        <img src="icons/youtube-music.svg">
+        <div>YouTube Music</div>
+      </div>
+      <div class="sidebar-link">
+        <img src="icons/library.svg">
+        <div>Library</div>
+      </div>
+    </nav>
+
+    <main>
+      
+      <section class="display-main" >
+      
+      </section>
+      
+    </main>
+     <h3>File Management - Manage your files easily!</h3>
+       <br>
+       <p>FileManagement is a file explorer with a theme from Windows Management applications such as:</p>
+       
+       
+       <ul>
+        <li>Computer Management</li>
+        
+        <li>Disk Management</li>
+        
+        <li>Device Manager</li>
+        <li id="Help-Section">Event Viewer</li>
+       </ul>
+       <br>
+      <h3 >Usage</h3>
+      <br>
+      <p>This is the GUI that FileManagement uses:</p>
+      <br>
+      <img src="Screenshot 2026-12-14 172749.png" style="width: 50%;">
+      <br>
+      <p>Use the + and - symbols to view inside drives or folders.</p>
+      <p>Click on a drive or folder to view it's contents:</p>
+      <br>
+      <img src="Screenshot 2026-12-14 174004.png" style="width: 50%;">
+      <br>
+      <p>The 'File' dropdown menu has the following options:</p>
+      <br>
+      <img src="Screenshot 2026-12-14 174328.png" style="width: 30%;">
+      <br>
+      <p>The 'Exit' option exits the program.</p>
+      <p>The 'Windows Explorer' option opens Windows Explorer.</p>
+      <br>
+      <p>The 'New Folder' option opens the following dialog:</p>
+      <br>
+      <img src="Screenshot 2026-12-14 174807.png" style="width: 30%;">
+      <br>
+      <p>From there you can type the full path for the new folder.</p>
+      <p>Press 'OK' for confirmation.</p>
+      <br>
+      <p>The 'New Text Document' option opens the following dialog:</p>
+      <br>
+      <img src="Screenshot 2026-12-14 175219.png" style="width: 30%;">
+      <br>
+      <p>From there you can the full path for the new file.</p>
+      <p>Press 'OK for confirmation.</p>
+      <br>
+      <p>The 'Home' dropdown menu has the following options:</p>
+      <br>
+      <img src="Screenshot 2026-12-14 175626.png" style="width: 30%;">
+      <br>
+      <p>The 'Cut' option deletes the selected file/folder and copies it to your cilpboard.</p>
+      <p>The 'Copy' option copies the selected file/folder to your cilpboard.</p>
+      <p>The 'Paste' option pastes the copied file/folder in to the selected directory.</p>
+      <p>The 'Copy Path' option copies the directory of the file/folder that is selected.</p>
+      <p>The rename option opens the following dialog:</p>
+      <br>
+      <img src="Screenshot 2026-12-14 180226.png" style="width: 30%;">
+      <br>
+      <p>Enter the new name of the selected folder/file and click 'OK' for confirmation.</p>
+      <br>
+      <p>The 'Delete' option deletes the selected folder/file.</p>
+      <p>The 'Properties' option displays the properties of the folder/file selected:</p>
+      <br>
+      <img src="Screenshot 2026-12-14 180835.png" style="width: 30%;">
+      <br>
+      <p>The 'Action' dropdown menu has the following options:</p>
+      <br>
+      <img src="Screenshot 2026-12-14 181008.png" style="width: 30%;">
+      <br>
+      <p>The 'Open' option opens the selected folder/file</p>
+      <p>The 'Run as administrator' option runs a file with administrator privileges.</p>
+      <p>The 'Open with...' option opens the following dialog:</p>
+      <br>
+      <img src="Screenshot 2026-12-14 181447.png" style="width: 30%;">
+      <br>
+      <p>Choose which application/program to open the file, and press 'Always' or 'Just once'</p>
+      <p>The 'Create Shorcut' option does not work. This is a known bug which will be fixed.</p>
+      <p>The 'Compress to ZIP' option does not work. This is a known bug which will be fixed.</p>
+      <p>The 'Open Disk Management' opens Disk Management.</p>
+      <br>
+      <p>The 'View' dropdown menu has the following options:</p>
+      <br>
+      <img src="Screenshot 2026-12-14 182414.png" style="width: 30%;">
+      <br> 
+      <p>The 'Detail' option views the items by detail:</p>
+      <br>
+      <img src="Screenshot 2026-12-14 182654.png" style="width: 30%;">
+      <br>
+      <p>The 'List' option views the items by a list:</p>
+      <br>
+      <img src="Screenshot 2026-12-14 182832.png" style="width: 30%;">
+      <br>
+      <p>The 'Small icons' option views the items by small icons:</p>
+      <br>
+      <img src="Screenshot 2026-12-14 183017.png" style="width: 50%;">
+      <br>
+      <p>The 'Toggle Grid Lines' option toggles the grid lines when the items are viewed by detail.</p>
+      <p>The 'Refresh' option refreshes the items.</p>
+      <br>
+      <p>The Right-Click context menu has many of the the same options from the dropdown menus.</p>
+      <p>The 'Refresh' option opens the menu:</p>
+      <br>
+      <img src="Screenshot 2026-12-14 183754.png" style="width: 40%;">
+      <br>
+      <p>The items can be organised by Name, Type, Size, and Date Modified.</p>
+      <p>The items can be listed by Ascending or Descending order.</p>
+      <br>
+      <p>Hotkeys</p>
+      <p>There are several Hotkeys in FileManagement, listed in the various Screenshots.</p>
+      <p>Warning! Windows locks Hotkeys. Some may not work, so run the program with administrator privileges if you are going to use the hotkeys.</p>
+      <br>
+      <h3 id="Download-Section">Download</h3>
+      <a download="FileManagement.exe">FileManagement.exe x64</a>
+      <br>
+      <br>
+      <br>
+      <br>
+      <script>
+
+ const searchInput = document.getElementById('searchInput');
+const itemList = document.getElementById('itemList');
+const listItems = document.querySelectorAll('#itemList li');
+const middleSection = document.querySelector('.middle-section');
+
+function filterResults() {
+  const query = searchInput.value.toLowerCase().trim();
+
+  if (query === '') {
+    itemList.style.display = 'none';
+    return;
+  }
+
+  let visibleCount = 0;
+
+  listItems.forEach(function (item) {
+    const text = item.textContent.toLowerCase();
+    if (text.includes(query)) {
+      item.style.display = '';
+      visibleCount++;
+    } else {
+      item.style.display = 'none';
+    }
+  });
+
+  itemList.style.display = visibleCount > 0 ? 'block' : 'none';
+}
+
+// Filter while typing
+searchInput.addEventListener('input', filterResults);
+
+// Re-open dropdown if user clicks back into the search box with text already inside
+searchInput.addEventListener('focus', filterResults);
+
+// Close dropdown automatically when clicking anywhere outside the search bar/list
+document.addEventListener('click', function (event) {
+  if (!middleSection.contains(event.target)) {
+    itemList.style.display = 'none';
+  }
+});
+
+
+
+
+  </script>
+  </body>
+</html>

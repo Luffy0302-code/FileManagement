@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>YouTube.com Clone</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/general.css">
+    <link rel="stylesheet" href="styles/header.css">
+    <link rel="stylesheet" href="styles/main-panels.css">
+    <link rel="stylesheet" href="styles/sidebar.css">
+
+    <style>
+   
+
+#itemList li {
+  line-height: 24px;       /* Keeps each text row uniform */
+}
+    </style>
+  </head>
+
+  <body>
+    <header class="header">
+      <div class="left-section">
+        <img class="hamburger-menu" src="icons/hamburger-menu.svg">
+        <img class="youtube-logo" src="icons/youtube-logo.svg">
+      </div>
+      <div class="middle-section">
+        <input class="search-bar" type="text" placeholder="Search" id="searchInput">
+        <button class="search-button">
+          <img class="search-icon" src="icons/search.svg">
+          <div class="tooltip">Search</div>
+        
+        <!-- Put position absolute inside position relative -->
+       
+      </div>
+      <div class="right-section">
+       
+        
+        
+      </div>
+    </header>
+
+    <nav class="sidebar">
+      <a href="youtube.html" id="Link-Home">
+        <div class="sidebar-link">
+          <img src="icons/home.svg">
+          <div>Home</div>
+        </div>
+      </a>
+      <div class="sidebar-link">
+        <img src="icons/explore.svg">
+        <div>Explore</div>
+      </div>
+      <div class="sidebar-link">
+        <img src="icons/subscriptions.svg">
+        <div>Subscriptions</div>
+      </div>
+      <div class="sidebar-link">
+        <img src="icons/originals.svg">
+        <div>Originals</div>
+      </div>
+      <div class="sidebar-link">
+        <img src="icons/youtube-music.svg">
+        <div>YouTube Music</div>
+      </div>
+      <div class="sidebar-link">
+        <img src="icons/library.svg">
+        <div>Library</div>
+      </div>
+    </nav>
+
+    <main>
+      
+      <section class="display-main" >
+      <div class="container" >
+      <div class="box" >
+      
+      <ul id="itemList" >
+  
+  <li><a href="Download.html" class="SearchItems">Download Page</a></li>
+  <li><a href="Info.html" class="SearchItems">Infomation Page</a></li>
+  <li><a href="index.html" class="SearchItems">Home Page</a></li>
+  <li><a href="Download.html" class="SearchItems">Source Code</a></li>
+   </ul>
+  </div>
+  </div>
+      </section>
+      
+    </main>
+    
+      <script>
+const searchInput = document.getElementById('searchInput');
+const itemList = document.getElementById('itemList');
+const listItems = document.querySelectorAll('#itemList li');
+
+const rowHeight = 30; // Change this to adjust how much height each item adds (in pixels)
+
+searchInput.addEventListener('input', function () {
+  const query = searchInput.value.toLowerCase().trim();
+
+  // Hide the entire list if the search bar is empty
+  if (query === '') {
+    itemList.style.display = 'none';
+    itemList.style.height = '0px';
+    return;
+  }
+
+  let visibleCount = 0;
+
+  listItems.forEach(function (item) {
+    const text = item.textContent.toLowerCase();
+    if (text.includes(query)) {
+      item.style.display = '';
+      item.style.height = rowHeight + 'px'; // Keep each item matching the row height
+      visibleCount++;
+    } else {
+      item.style.display = 'none';
+    }
+  });
+
+  // Set the rectangle's height based on how many items matched
+  if (visibleCount > 0) {
+    itemList.style.display = 'block';
+    itemList.style.height = (visibleCount * rowHeight) + 'px';
+  } else {
+    itemList.style.display = 'none';
+    itemList.style.height = '0px';
+  }
+});
+
+
+
+
+  </script>
+  </body>
+</html>
